@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, FlaskConical, Microscope, ChartNoAxesCombined } from "lucide-react";
 import { siteConfig } from "../config/site";
 
-const portrait = "https://raw.githubusercontent.com/vanx-era/vansh-portfolio/23ed8aea2ee09a2a17fe72e93aba30eb65055464/Bg%20Remove.png";
+const portrait = "https://raw.githubusercontent.com/vanx-era/vansh-portfolio/main/public/portrait.webp";
 
 function Hero() {
   const { identity } = siteConfig;
